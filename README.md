@@ -129,17 +129,6 @@ Data Collection  →  Cleaning & Transformation  →  Exploratory Analysis
 </table>
 
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Mansour's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MansourMeshwady&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1a2e&title_color=a0aec0&icon_color=F2C811&text_color=ffffff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MansourMeshwady&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1a2e&title_color=a0aec0&text_color=ffffff)
-
-</div>
 
 ---
 
