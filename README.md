@@ -38,8 +38,8 @@ Data Collection  →  Cleaning & Transformation  →  Exploratory Analysis
 
 | | |
 |---|---|
-| 🏛️ **Education** | Bachelor of Commerce — Accounting |
-| 📊 **Specialisation** | Data Analyst Specialist — DEPI |
+| 🏛️ **Education** | Bachelor of Commerce — Accounting (English Section) |
+| 📊 **Specialisation** | Data Analyst Specialist  |
 | 📈 **Experience** | 2 Years — Marketing Industry |
 | 🤖 **AI Training** | IBM SkillsBuild · AI For Everyone |
 | 🌍 **Location** | Cairo, Egypt |
@@ -128,18 +128,6 @@ Data Collection  →  Cleaning & Transformation  →  Exploratory Analysis
 <tr><td>✅</td><td><strong>Digital Egypt Pioneers Initiative (DEPI)</strong> — Data Analyst Specialist</td></tr>
 </table>
 
----
-
-## 🌱 Currently Learning
-
-```python
-current_focus = {
-    "SQL"      : "Advanced window functions & query optimisation",
-    "Power BI" : "Advanced DAX & time intelligence measures",
-    "ML"       : "Model evaluation, precision-recall, cross-validation",
-    "Python"   : "Data engineering & pipeline automation",
-}
-```
 
 ---
 
